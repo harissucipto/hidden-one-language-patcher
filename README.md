@@ -5,20 +5,12 @@ Patch bahasa Indonesia untuk game **异人之下** (Yi Ren Zhi Xia) di Android.
 Aplikasi ini menerjemahkan teks game — menu, tombol, quest, tutorial, dan dialog — dari
 Bahasa Mandarin ke Bahasa Indonesia, tanpa mengubah akun atau data permainan.
 
-> **Belum punya game?** Unduh [APK game khusus](https://github.com/harissucipto/hidden-one-language-patcher/releases/download/game-apk/Yi-Ren-Zhi-Xia-Shared.apk)
-> dan [patcher Langsung](https://github.com/harissucipto/hidden-one-language-patcher/releases/latest/download/Hidden-One-Language-Patcher-Shared.apk) —
-> tidak perlu Shizuku atau root, langsung bisa pasang terjemahan.
-
 ### Unduh
 
 | File | Keterangan |
 |------|-----------|
-| [Hidden-One-Language-Patcher.apk](https://github.com/harissucipto/hidden-one-language-patcher/releases/latest/download/Hidden-One-Language-Patcher.apk) | Patcher (butuh Shizuku atau Root) |
-| [Hidden-One-Language-Patcher-Shared.apk](https://github.com/harissucipto/hidden-one-language-patcher/releases/latest/download/Hidden-One-Language-Patcher-Shared.apk) | Patcher mode Langsung (tanpa Shizuku/Root) |
+| [Hidden-One-Language-Patcher.apk](https://github.com/harissucipto/hidden-one-language-patcher/releases/latest/download/Hidden-One-Language-Patcher.apk) | Aplikasi patcher |
 | [Yi-Ren-Zhi-Xia-Shared.apk](https://github.com/harissucipto/hidden-one-language-patcher/releases/download/game-apk/Yi-Ren-Zhi-Xia-Shared.apk) | APK game khusus (hanya untuk mode Langsung) |
-
-> Patcher standar dan Patcher Langsung adalah dua aplikasi berbeda yang bisa terpasang
-> bersamaan. Pilih salah satu sesuai metode yang kamu pakai.
 
 ## Baca dulu: risiko akun
 
@@ -28,7 +20,9 @@ Anda tanggung sendiri.
 
 ## Cara Pakai
 
-1. Instal [patcher](https://github.com/harissucipto/hidden-one-language-patcher/releases/latest/download/Hidden-One-Language-Patcher.apk) (atau [patcher Langsung](https://github.com/harissucipto/hidden-one-language-patcher/releases/latest/download/Hidden-One-Language-Patcher-Shared.apk) untuk mode Langsung)
+Cukup 2 langkah: pilih metode akses, lalu tekan Pasang Terjemahan.
+
+1. Instal [patcher](https://github.com/harissucipto/hidden-one-language-patcher/releases/latest/download/Hidden-One-Language-Patcher.apk)
 2. Pilih metode akses (lihat di bawah)
 3. Pastikan game tertutup
 4. Tekan **Pasang Terjemahan**
@@ -41,7 +35,7 @@ dengan perangkat kamu.
 
 ### Shizuku
 
-Cocok untuk semua perangkat Android, **tanpa root**. Pakai patcher standar.
+Cocok untuk semua perangkat Android, **tanpa root**.
 
 - Butuh aplikasi [Shizuku](https://shizuku.rikka.app/) terinstal dan aktif
 - Aktifkan Shizuku lewat Wireless Debugging (tersedia di Pengaturan > Opsi Pengembang)
@@ -50,7 +44,7 @@ Cocok untuk semua perangkat Android, **tanpa root**. Pakai patcher standar.
 
 ### Root
 
-Cocok untuk perangkat yang sudah di-root (Magisk, KernelSU, dsb). Pakai patcher standar.
+Cocok untuk perangkat yang sudah di-root (Magisk, KernelSU, dsb).
 
 - Tidak butuh Shizuku
 - Cukup izinkan akses root saat diminta
@@ -58,15 +52,11 @@ Cocok untuk perangkat yang sudah di-root (Magisk, KernelSU, dsb). Pakai patcher 
 
 ### Langsung
 
-Cocok untuk yang tidak mau repot dengan Shizuku atau root. Pakai **patcher Langsung**.
+Cocok untuk yang tidak mau repot dengan Shizuku atau root.
 
 - Tidak butuh Shizuku dan tidak butuh root
-- Perlu menginstal **[APK game khusus](https://github.com/harissucipto/hidden-one-language-patcher/releases/download/game-apk/Yi-Ren-Zhi-Xia-Shared.apk)** dan **[patcher Langsung](https://github.com/harissucipto/hidden-one-language-patcher/releases/latest/download/Hidden-One-Language-Patcher-Shared.apk)**
-- Game yang sudah terinstal harus dihapus dulu, lalu instal APK game khusus
+- Perlu menginstal [APK game khusus](https://github.com/harissucipto/hidden-one-language-patcher/releases/download/game-apk/Yi-Ren-Zhi-Xia-Shared.apk) (game yang sudah terinstal harus dihapus dulu)
 - Setelah itu, patcher bisa langsung memasang terjemahan tanpa aplikasi tambahan
-
-> **Penting**: Menghapus game akan menghapus semua data lokal. Pastikan akun game sudah
-> terhubung (WeChat atau akun lain) supaya bisa login kembali setelah instal ulang.
 
 ## Setelah Game Update
 

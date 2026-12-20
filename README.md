@@ -58,6 +58,43 @@ Cocok untuk yang tidak mau repot dengan Shizuku atau root.
 - Perlu menginstal [APK game khusus](https://github.com/harissucipto/hidden-one-language-patcher/releases/download/game-apk/Yi-Ren-Zhi-Xia-Shared.apk) (game yang sudah terinstal harus dihapus dulu)
 - Setelah itu, patcher bisa langsung memasang terjemahan tanpa aplikasi tambahan
 
+#### Cara login di mode Langsung
+
+**Jangan tekan tombol Login WeChat.** Di APK game khusus ini tombol itu bisa gagal.
+Pakai **ikon pindai** di sisi kanan atas layar login, lalu pindai kode QR-nya dari HP lain
+yang sudah ada WeChat. Login QQ tidak terpengaruh.
+
+Panduan yang sama muncul di patcher saat kamu menekan tautan unduh APK game.
+
+**1. Di layar login game, ketuk ikon pindai di sisi kanan atas.**
+
+![Ketuk ikon pindai, jangan tombol Login WeChat](images/login-1.png)
+
+**2. Kode QR muncul di layar game. Biarkan layar ini terbuka.**
+
+![Kode QR muncul di layar game](images/login-2.png)
+
+**3. Di HP lain yang WeChat-nya sudah login, buka WeChat, ketuk tombol + di kanan atas, lalu pilih Scan (扫一扫).**
+
+![Buka WeChat, ketuk +, pilih Scan](images/login-3.png)
+
+**4. Arahkan kamera HP itu ke kode QR di layar game, lalu setujui login di HP itu.**
+
+![Arahkan kamera ke kode QR lalu setujui login](images/login-4.png)
+
+#### Cuma punya satu HP?
+
+Pakai cermin datar:
+
+1. Buka game sampai kode QR muncul (langkah 1 dan 2 di atas).
+2. Aktifkan layar terbagi (split screen), game di atas.
+3. Buka WeChat di bagian bawah, ketuk **+**, pilih **Scan**.
+4. Di layar Scan, ganti ke **kamera depan**.
+5. Hadapkan layar HP ke cermin, kira-kira 15 cm, di tempat yang cukup terang.
+6. Setelah kode terbaca, setujui login di WeChat.
+
+![Login dengan satu HP memakai cermin](images/login-5.png)
+
 ## Setelah Game Update
 
 Saat game update, teks akan kembali ke Bahasa Mandarin. Tutup game, buka patcher,
